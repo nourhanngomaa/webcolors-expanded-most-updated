@@ -71,7 +71,7 @@ def _linearize_channel(value: int) -> float:
     c = value / 255
     if c <= _LINEAR_CUTOFF:
         return c / _LINEAR_DIVISOR
-    return ((c + _GAMMA_OFFSET) / _GAMMA_DIVISOR) ** _GAMMA_EXPONENT
+    return (c + _GAMMA_OFFSET) / _GAMMA_DIVISOR ** _GAMMA_EXPONENT
 
 
 def _truncate_ratio(value: float) -> float:
