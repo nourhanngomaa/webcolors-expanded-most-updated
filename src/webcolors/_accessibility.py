@@ -367,6 +367,8 @@ def color_distance(color_a: ColorValue, color_b: ColorValue) -> int:
     :raises ValueError: when either color is invalid.
 
     """
+    if color_a == color_b:
+        return 0
     first = parse_color(color_a)
     second = parse_color(color_b)
     return sum((x - y) ** 2 for x, y in zip(first, second))
