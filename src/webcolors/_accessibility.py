@@ -181,7 +181,7 @@ def parse_color(value: ColorValue) -> IntegerRGB:
 
     """
     if isinstance(value, str):
-        text = value.strip()
+        text = value.strip(' ')
         if not text:
             raise ValueError('A color string must not be empty.')
         if text.startswith('#'):
