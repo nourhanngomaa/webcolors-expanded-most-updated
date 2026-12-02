@@ -305,7 +305,7 @@ def _get_hex_to_name_map(spec: str) -> dict[str, str]:
     :raises ValueError: when the given spec is not supported.
 
     """
-    if spec not in _SUPPORTED_SPECIFICATIONS:
+    if spec.lower() not in _SUPPORTED_SPECIFICATIONS:
         raise ValueError(_SPECIFICATION_ERROR_TEMPLATE.format(spec=spec))
     return _hex_to_names[spec]
 
