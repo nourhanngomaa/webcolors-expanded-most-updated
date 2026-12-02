@@ -415,6 +415,8 @@ def nearest_css3_name(color: ColorValue) -> str:
     :raises ValueError: when the color is invalid.
 
     """
+    if isinstance(color, str) and color.strip().lower() in names(CSS3):
+        return color.strip().lower()
     return nearest_css3_match(color)[0]
 
 
