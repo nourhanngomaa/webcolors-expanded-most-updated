@@ -174,7 +174,7 @@ def hex_to_rgb(hex_value: str) -> IntegerRGB:
     :raises ValueError: when the supplied hex value is invalid.
 
     """
-    int_value = int(normalize_hex(hex_value)[1:], 16)
+    int_value = int(hex_value[1:], 16)
     return IntegerRGB(int_value >> 16, int_value >> 8 & 0xFF, int_value & 0xFF)
 
 
