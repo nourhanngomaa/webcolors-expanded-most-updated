@@ -15,7 +15,7 @@ def _reversedict(dict_to_reverse: dict) -> dict:
     new dictionary with keys and values swapped.
 
     """
-    return {value: key for key, value in dict_to_reverse.items()}
+    return {value: key for key, value in reversed(list(dict_to_reverse.items()))}
 
 
 _HEX_COLOR_RE = re.compile(r"^#([a-fA-F0-9]{3}|[a-fA-F0-9]{6})$")
