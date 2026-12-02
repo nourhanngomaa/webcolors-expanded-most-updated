@@ -130,7 +130,7 @@ def _parse_sequence(value: Sequence[Any]) -> IntegerRGB:
                     f'between 0% and 100% inclusive.'
                 )
         return rgb_percent_to_rgb(items)
-    if all(isinstance(item, int) and not isinstance(item, bool) for item in items):
+    if all(type(item) is int for item in items):
         for item in items:
             if item < 0 or item > 255:
                 raise ValueError(
