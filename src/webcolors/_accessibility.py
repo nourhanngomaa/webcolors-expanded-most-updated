@@ -95,7 +95,7 @@ def _check_number(value: Any, name: str, low: float, high: float) -> float:
     all raise :exc:`ValueError`.
 
     """
-    if isinstance(value, bool) or not isinstance(value, (int, float)):
+    if isinstance(value, bool) or not hasattr(value, '__float__'):
         raise ValueError(f'{name} must be a real number; got {value!r}.')
     number = float(value)
     if math.isnan(number) or number < low or number > high:
