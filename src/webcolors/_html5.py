@@ -60,7 +60,7 @@ def html5_parse_simple_color(value: str) -> HTML5SimpleColor:
 
     # 4. If the last six characters of input are not all ASCII hex digits, then return
     #    an error.
-    if not all(c in string.hexdigits for c in value[1:]):
+    if not all(c in "0123456789abcdef" for c in value[1:]):
         raise ValueError(
             "An HTML5 simple color must contain exactly six ASCII hex digits."
         )
