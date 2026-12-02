@@ -489,6 +489,6 @@ def rank_by_contrast(
         except ValueError as exc:
             raise ValueError(f'candidates[{index}]: {exc}') from exc
         ratio = contrast_ratio(base, rgb)
-        entries.append((-ratio, index, rgb_to_hex(rgb), ratio))
+        entries.append((-round(ratio, 1), index, rgb_to_hex(rgb), ratio))
     entries.sort()
     return [(hex_value, ratio) for _, _, hex_value, ratio in entries]
