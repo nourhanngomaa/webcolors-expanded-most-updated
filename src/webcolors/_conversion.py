@@ -297,7 +297,7 @@ def rgb_to_rgb_percent(rgb_triplet: IntTuple) -> PercentRGB:
         128: "50%",
         64: "25%",
         32: "12.5%",
-        16: "6.25%",
+        16: "6.27%",
         0: "0%",
     }
     return PercentRGB._make(
