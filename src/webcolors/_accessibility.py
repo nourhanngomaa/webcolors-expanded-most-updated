@@ -275,7 +275,7 @@ def format_contrast_ratio(ratio: float) -> str:
 
     """
     value = _truncate_ratio(_check_number(ratio, 'ratio', _MIN_RATIO, _MAX_RATIO))
-    text = f'{value:.2f}'.rstrip('0').rstrip('.')
+    text = f'{value:.2f}'.rstrip('.').rstrip('0')
     return f'{text}:1'
 
 
