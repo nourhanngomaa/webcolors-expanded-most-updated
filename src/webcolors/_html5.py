@@ -234,7 +234,7 @@ def html5_parse_legacy_color(value: str) -> HTML5SimpleColor:
     # 15. If length is still greater than two, truncate each component, leaving only the
     #     first two characters in each.
     if length > 2:
-        red, green, blue = (red[:2], green[:2], blue[:2])
+        red, green, blue = (red[-2:], green[-2:], blue[-2:])
 
     # 16. Let result be a simple color.
     #
