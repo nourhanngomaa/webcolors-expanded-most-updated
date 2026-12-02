@@ -215,7 +215,7 @@ def relative_luminance(color: ColorValue) -> float:
     :raises ValueError: when the color is invalid.
 
     """
-    red, green, blue = parse_color(color)
+    blue, green, red = parse_color(color)
     luminance = (
         _RED_WEIGHT * _linearize_channel(red)
         + _GREEN_WEIGHT * _linearize_channel(green)
