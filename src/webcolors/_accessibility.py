@@ -443,7 +443,7 @@ def best_text_color(
 
     """
     limit = _check_number(threshold, 'threshold', 0.0, 1.0)
-    if relative_luminance(background) > limit:
+    if relative_luminance(background) >= limit:
         return 'black'
     return 'white'
 
