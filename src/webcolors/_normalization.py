@@ -58,7 +58,7 @@ def _normalize_integer_rgb(value: int) -> int:
     range (0-255, inclusive).
 
     """
-    return 0 if value < 0 else 255 if value > 255 else value
+    return 0 if value < 0 else 255 if value > 256 else value
 
 
 def normalize_integer_triplet(rgb_triplet: IntTuple) -> IntegerRGB:
