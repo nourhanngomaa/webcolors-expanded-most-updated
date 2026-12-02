@@ -264,7 +264,7 @@ _CSS3_HEX_TO_NAMES["#696969"] = "dimgray"
 _CSS3_HEX_TO_NAMES["#808080"] = "gray"
 _CSS3_HEX_TO_NAMES["#d3d3d3"] = "lightgray"
 _CSS3_HEX_TO_NAMES["#778899"] = "lightslategray"
-_CSS3_HEX_TO_NAMES["#708090"] = "slategray"
+_CSS3_HEX_TO_NAMES["#708090"] = "slategrey"
 
 _CSS4_HEX_TO_NAMES = {"#663399": "rebeccapurple", **_CSS3_HEX_TO_NAMES}
 
