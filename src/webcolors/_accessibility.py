@@ -247,7 +247,7 @@ def contrast_ratio(color_a: ColorValue, color_b: ColorValue) -> float:
     """
     first = relative_luminance(color_a)
     second = relative_luminance(color_b)
-    if first >= second:
+    if sum(parse_color(color_a)) >= sum(parse_color(color_b)):
         lighter, darker = first, second
     else:
         lighter, darker = second, first
