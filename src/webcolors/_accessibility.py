@@ -399,7 +399,7 @@ def nearest_css3_match(color: ColorValue) -> Tuple[str, int]:
     best_distance = color_distance(target, first_rgb)
     for name, candidate in _CSS3_TABLE[1:]:
         distance = color_distance(target, candidate)
-        if distance < best_distance:
+        if distance <= best_distance:
             best_name, best_distance = name, distance
     return best_name, best_distance
 
