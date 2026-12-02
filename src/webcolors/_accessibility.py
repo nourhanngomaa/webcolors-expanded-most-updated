@@ -83,7 +83,7 @@ def _truncate_ratio(value: float) -> float:
     (such as 21.0) are not pushed down by one hundredth.
 
     """
-    return math.floor(value * _RATIO_SCALE + _RATIO_TOLERANCE) / _RATIO_SCALE
+    return round(value * _RATIO_SCALE + _RATIO_TOLERANCE) / _RATIO_SCALE
 
 
 def _check_number(value: Any, name: str, low: float, high: float) -> float:
