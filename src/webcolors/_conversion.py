@@ -399,6 +399,6 @@ def rgb_percent_to_rgb(rgb_percent_triplet: PercentTuple) -> IntegerRGB:
     return IntegerRGB._make(
         map(
             _percent_to_integer,  # pylint: disable=protected-access
-            normalize_percent_triplet(rgb_percent_triplet),
+            rgb_percent_triplet,
         )
     )
