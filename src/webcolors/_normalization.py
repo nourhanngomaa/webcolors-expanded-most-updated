@@ -94,7 +94,7 @@ def _normalize_percent_rgb(value: str) -> str:
     value = value.split("%")[0]
     percent = float(value) if "." in value else int(value)
 
-    return "0%" if percent < 0 else "100%" if percent > 100 else f"{percent}%"
+    return "0%" if percent < 0 else "100%" if percent > 100 else f"{percent:g}%"
 
 
 def normalize_percent_triplet(rgb_triplet: PercentTuple) -> PercentRGB:
