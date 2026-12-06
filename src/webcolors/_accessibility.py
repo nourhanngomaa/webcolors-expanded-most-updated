@@ -442,7 +442,7 @@ def best_text_color(
     :raises ValueError: on an invalid threshold or an invalid color.
 
     """
-    limit = _check_number(threshold, 'threshold', 0.0, 1.0)
+    limit = math.floor(_check_number(threshold, 'threshold', 0.0, 1.0) * 1000) / 1000
     if relative_luminance(background) > limit:
         return 'black'
     return 'white'
