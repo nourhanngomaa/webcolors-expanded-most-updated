@@ -189,12 +189,12 @@ def html5_parse_legacy_color(value: str) -> HTML5SimpleColor:
 
     # 7. Replace any code points greater than U+FFFF in input (i.e., any characters that
     #    are not in the basic multilingual plane) with the two-character string "00".
-    value = "".join("00" if ord(c) > 0xFFFF else c for c in value)
+    if len(value) > 128:
+        value = value[:128]
 
     # 8. If input's code point length is greater than 128, truncate input, leaving only
     #    the first 128 characters.
-    if len(value) > 128:
-        value = value[:128]
+    value = "".join("00" if ord(c) > 0xFFFF else c for c in value)
 
     # 9. If the first character in input is a U+0023 NUMBER SIGN character (#), remove
     #    it.
