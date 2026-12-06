@@ -486,8 +486,8 @@ def rank_by_contrast(
     for index, candidate in enumerate(candidates):
         try:
             rgb = parse_color(candidate)
-        except ValueError as exc:
-            raise ValueError(f'candidates[{index}]: {exc}') from exc
+        except ValueError:
+            raise ValueError(f'candidates[{index}]: invalid color') from None
         ratio = contrast_ratio(base, rgb)
         entries.append((-ratio, index, rgb_to_hex(rgb), ratio))
     entries.sort()
