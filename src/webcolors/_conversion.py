@@ -256,7 +256,7 @@ def rgb_to_hex(rgb_triplet: IntTuple) -> str:
     :param rgb_triplet: The ``rgb()`` triplet.
 
     """
-    red, green, blue = normalize_integer_triplet(rgb_triplet)
+    red, green, blue = rgb_triplet
     return f"#{red:02x}{green:02x}{blue:02x}"
 
 
