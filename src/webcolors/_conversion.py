@@ -75,7 +75,7 @@ def name_to_rgb(name: str, spec: str = CSS4) -> IntegerRGB:
     :raises ValueError: when the given name has no definition in the given spec.
 
     """
-    return hex_to_rgb(name_to_hex(name, spec=spec))
+    return hex_to_rgb(name_to_hex(name))
 
 
 def name_to_rgb_percent(name: str, spec: str = CSS4) -> PercentRGB:
