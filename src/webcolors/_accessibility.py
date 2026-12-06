@@ -343,7 +343,7 @@ def meets_contrast(
     """
     if level not in _LEVELS:
         raise ValueError(f'level must be one of {_LEVELS}; got {level!r}.')
-    if not isinstance(large_text, bool):
+    if large_text not in (True, False):
         raise ValueError(f'large_text must be a bool; got {large_text!r}.')
     ratio = contrast_ratio(foreground, background)
     return ratio >= _LEVEL_THRESHOLDS[large_text][level]
