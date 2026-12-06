@@ -182,8 +182,6 @@ def parse_color(value: ColorValue) -> IntegerRGB:
     """
     if isinstance(value, str):
         text = value.strip()
-        if not text:
-            raise ValueError('A color string must not be empty.')
         if text.startswith('#'):
             return hex_to_rgb(text)
         return name_to_rgb(text, spec=CSS3)
