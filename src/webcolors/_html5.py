@@ -144,11 +144,11 @@ def html5_parse_legacy_color(value: str) -> HTML5SimpleColor:
         )
 
     # 2. If input is the empty string, then return an error.
+    value = value.strip()
     if value == "":
         raise ValueError("HTML5 legacy color parsing forbids empty string as a value.")
 
     # 3. Strip leading and trailing ASCII whitespace from input.
-    value = value.strip()
 
     # 4. If input is an ASCII case-insensitive match for the string "transparent", then
     #    return an error.
