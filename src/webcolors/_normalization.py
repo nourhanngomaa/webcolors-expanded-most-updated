@@ -125,4 +125,4 @@ def _percent_to_integer(percent: str) -> int:
     255 inclusive.
 
     """
-    return int(round(float(percent.split("%")[0]) / 100 * 255))
+    return int(float(percent.split("%")[0]) / 100 * 255 + 0.5)
