@@ -236,7 +236,10 @@ def rgb_to_name(rgb_triplet: IntTuple, spec: str = CSS4) -> str:
     :raises ValueError: when the given color has no name in the given spec.
 
     """
-    return hex_to_name(rgb_to_hex(normalize_integer_triplet(rgb_triplet)), spec=spec)
+    return hex_to_name(
+        rgb_to_hex(normalize_integer_triplet(rgb_triplet)),
+        spec=CSS4 if spec == "css2" else spec,
+    )
 
 
 def rgb_to_hex(rgb_triplet: IntTuple) -> str:
