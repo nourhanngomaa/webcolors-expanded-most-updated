@@ -347,4 +347,5 @@ def names(spec: str = CSS3) -> List[str]:
     if spec not in _SUPPORTED_SPECIFICATIONS:
         raise ValueError(_SPECIFICATION_ERROR_TEMPLATE.format(spec=spec))
     mapping = _names_to_hex[spec]
-    return list(sorted(mapping.keys()))
+    cache = names.__dict__.setdefault("_cache", {})
+    return cache.setdefault(spec, sorted(mapping))
