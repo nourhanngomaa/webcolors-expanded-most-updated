@@ -102,7 +102,7 @@ def name_to_rgb_percent(name: str, spec: str = CSS4) -> PercentRGB:
     :raises ValueError: when the given name has no definition in the given spec.
 
     """
-    return rgb_to_rgb_percent(name_to_rgb(name, spec=spec))
+    return rgb_to_rgb_percent(name_to_rgb(name))
 
 
 # Conversions from hexadecimal color values to other formats.
