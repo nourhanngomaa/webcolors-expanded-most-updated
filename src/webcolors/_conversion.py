@@ -302,7 +302,7 @@ def rgb_to_rgb_percent(rgb_triplet: IntTuple) -> PercentRGB:
     }
     return PercentRGB._make(
         specials.get(d, f"{d / 255.0 * 100:.02f}%")
-        for d in normalize_integer_triplet(rgb_triplet)
+        for d in rgb_triplet
     )
 
 
