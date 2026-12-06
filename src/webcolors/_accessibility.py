@@ -303,7 +303,7 @@ def contrast_level(ratio: float, large_text: bool = False) -> str:
        ``large_text`` is not a :class:`bool`.
 
     """
-    value = _check_number(ratio, 'ratio', _MIN_RATIO, _MAX_RATIO)
+    value = round(_check_number(ratio, 'ratio', _MIN_RATIO, _MAX_RATIO), 2)
     if not isinstance(large_text, bool):
         raise ValueError(f'large_text must be a bool; got {large_text!r}.')
     thresholds = _LEVEL_THRESHOLDS[large_text]
